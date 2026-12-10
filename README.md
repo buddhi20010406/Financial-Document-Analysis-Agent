@@ -1,4 +1,5 @@
 # Apple Financial Document Analysis Agent
+![Financial Document Analysis Agent Architecture](agent_architecture.png)
 
 ## Project Overview
 
