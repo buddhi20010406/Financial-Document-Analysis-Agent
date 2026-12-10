@@ -98,8 +98,8 @@ These documents serve as the primary knowledge sources for the agent.
 
 ## Author
 
-**E.A.T. Buddhi Dhananjana**
-Undergraduate |B.Sc.(Hons) Data Science 
+**E.A.T. Buddhi Dhananjana** |
+Undergraduate |B.Sc.(Hons) Data Science |
 Department of Statistics & Computer Science  
 Faculty of Science  
 University of Peradeniya
